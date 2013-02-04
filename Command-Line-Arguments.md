@@ -10,6 +10,11 @@ This is the file that contains your urls to 'warm'
 
 This is an optional argument that causes an `error.log` file to be created with all unsuccessful urls in it.
 
+### Retries (optional) [-r, --retries]
+    -r 3
+
+This is the number of times we want to retry failed checks
+
 ### View Help [--help]
 
 This will show the help page.
