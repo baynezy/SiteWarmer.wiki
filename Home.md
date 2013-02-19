@@ -5,5 +5,5 @@ This is project to allow you to create applications for hitting URLs and checkin
 ### Pages
 
 * [Creating a Config File](https://github.com/baynezy/SiteWarmer/wiki/Config-File)
-* As a Library
+* [As a Library](https://github.com/baynezy/SiteWarmer/wiki/Library)
 * [As a Console Application](https://github.com/baynezy/SiteWarmer/wiki/Console-Application)
