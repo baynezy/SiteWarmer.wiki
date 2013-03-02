@@ -1,6 +1,6 @@
 ## Supported Command Line Arguments
 
-### Input File (Required) [-i, --input]
+### Input File (Optional) [-i, --input]
     -i filename.txt
 
 This is the file that contains your urls to 'warm'
@@ -13,7 +13,10 @@ This is an optional argument that causes an `error.log` file to be created with 
 ### Retries (optional) [-r, --retries]
     -r 3
 
-This is the number of times we want to retry failed checks
+### See Version (optional) [-v, --version]
+    -v
+
+This will output the current installed version to the console
 
 ### View Help [--help]
 
