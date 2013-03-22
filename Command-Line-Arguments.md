@@ -3,7 +3,7 @@
 ### Input File (Required) [-i, --input]
     -i filename.txt
 
-This is the file that contains your urls to 'warm'
+This is a comma separated list of input files that contains your urls to 'warm'
 
 ### Log Errors (Optional) [-l, --logerror]
     -l
