@@ -4,7 +4,7 @@ While the bulk of the documentation refers to using SiteWarmer as a [console app
 
 #### Architecture
 
-![Class Diagram](/images/ClassDiagram.png)
+![Class Diagram](images/ClassDiagram.png)
 
 ##### SiteWarmer.Core.Config.Check
 
