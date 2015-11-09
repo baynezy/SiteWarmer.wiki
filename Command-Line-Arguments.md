@@ -1,11 +1,11 @@
 ## Supported Command Line Arguments
 
-### Input File (Optional) [-i, --input]
+### Input File (required) [-i, --input]
     -i filename.txt
 
 This is the file that contains your urls to 'warm'
 
-### Log Errors (Optional) [-l, --logerror]
+### Log Errors (optional) [-l, --logerror]
     -l
 
 This is an optional argument that causes an `error.log` file to be created with all unsuccessful urls in it.
