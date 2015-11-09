@@ -4,6 +4,8 @@ While the bulk of the documentation refers to using SiteWarmer as a [console app
 
 #### Architecture
 
+![Class Diagram](/images/ClassDiagram.png)
+
 ##### SiteWarmer.Core.Config.Check
 
 This is the basic unit of SiteWarmer; these represent each individual URL that you wish to hit and what the expected content is on the resultant response.
